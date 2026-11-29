@@ -322,6 +322,13 @@
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/byepervisor_reborn_1160_v1.0.elf",
       "version": "v1.0",
       "checksum": "b906cc431c6b2332e4a4cfdc584ecc385389f97e486342f6525135b19144f1e8"
+    },
+    {
+      "id": "vi-patch",
+      "name": "vi-patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/vi-patch.elf",
+      "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249"
     }
   ]
 }
