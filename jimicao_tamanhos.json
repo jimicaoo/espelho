@@ -82,5 +82,8 @@
   },
   "kstuff-1.15-dr-test5.elf": {
     "size": 1927240
+  },
+  "vi-patch.elf": {
+    "size": 152792
   }
 }
