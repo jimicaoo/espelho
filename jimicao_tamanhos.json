@@ -77,10 +77,10 @@
   "shadowmountplus.elf": {
     "size": 3626576
   },
-  "kstuff-1.15-dr-test3.elf": {
-    "size": 1927240
-  },
   "pldmgr_v0.6.4.elf": {
     "size": 2828760
+  },
+  "kstuff-1.15-dr-test5.elf": {
+    "size": 1927240
   }
 }
