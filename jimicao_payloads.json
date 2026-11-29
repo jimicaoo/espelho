@@ -325,10 +325,12 @@
     },
     {
       "id": "vi-patch",
-      "name": "vi-patch",
-      "filename": "vi-patch.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/vi-patch.elf",
-      "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249"
+      "name": "VI patch",
+      "filename": "vi-patch_v1.5.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/vi-patch_v1.5.elf",
+      "version": "v1.5",
+      "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249",
+      "author": "ZiZc3"
     }
   ]
 }
