@@ -50,9 +50,6 @@
   "garlic-savemgr_v1.13.3.elf": {
     "size": 9741656
   },
-  "pldmgr_v0.6.3.elf": {
-    "size": 2795992
-  },
   "ps5vr-helper_v1.3.3.elf": {
     "size": 135512
   },
@@ -82,5 +79,8 @@
   },
   "kstuff-1.15-dr-test3.elf": {
     "size": 1927240
+  },
+  "pldmgr_v0.6.4.elf": {
+    "size": 2828760
   }
 }
