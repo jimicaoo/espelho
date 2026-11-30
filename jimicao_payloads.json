@@ -333,6 +333,13 @@
       "category": "Patch de jogos",
       "checksum": "137b5a337ad99c631f842c3122b4545651ec1f221d2c049e114334015587c249",
       "author": "ZiZc3"
+    },
+    {
+      "id": "PS5SX3-Installer-fast",
+      "name": "PS5SX3-Installer-fast",
+      "filename": "PS5SX3-Installer-fast.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer-fast.elf",
+      "checksum": "7a8824d0109de8a15ff9cbe1ea56a61412983f9beec435a2f098113a58643ce4"
     }
   ]
 }
