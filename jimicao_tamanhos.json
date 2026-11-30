@@ -85,5 +85,8 @@
   },
   "pldmgr_v0.6.5.elf": {
     "size": 2861528
+  },
+  "PS5SX3-Installer-fast.elf": {
+    "size": 985248
   }
 }
