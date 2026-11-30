@@ -77,13 +77,13 @@
   "shadowmountplus.elf": {
     "size": 3626576
   },
-  "pldmgr_v0.6.4.elf": {
-    "size": 2828760
-  },
   "kstuff-1.15-dr-test5.elf": {
     "size": 1927240
   },
   "vi-patch_v1.5.elf": {
     "size": 152792
+  },
+  "pldmgr_v0.6.5.elf": {
+    "size": 2861528
   }
 }
