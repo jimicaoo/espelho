@@ -97,5 +97,8 @@
   },
   "PS5SX3-Installer.elf": {
     "size": 985248
+  },
+  "PS5SX3-Installer-fast.elf": {
+    "size": 985248
   }
 }
