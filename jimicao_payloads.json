@@ -328,8 +328,7 @@
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer-fast_v1.0.elf",
       "description": "Instalador do emulador de PS3 PS5SX3.",
       "version": "v1.0",
-      "category": "Patch de jogos",
-      "checksum": "7a8824d0109de8a15ff9cbe1ea56a61412983f9beec435a2f098113a58643ce4"
+      "category": "Patch de jogos"
     },
     {
       "id": "kstuff-ng",
