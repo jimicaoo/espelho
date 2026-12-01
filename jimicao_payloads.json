@@ -322,10 +322,10 @@
       "author": "ZiZc3"
     },
     {
-      "id": "PS5SX3-Installer-fast",
-      "name": "PS5SX3 Installer Fast",
-      "filename": "PS5SX3-Installer-fast_v1.0.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer-fast_v1.0.elf",
+      "id": "PS5SX3-Installer",
+      "name": "PS5SX3 Installer",
+      "filename": "PS5SX3-Installer_v1.0.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer_v1.0.elf",
       "description": "Instalador do emulador de PS3 PS5SX3.",
       "version": "v1.0",
       "category": "Patch de jogos"
