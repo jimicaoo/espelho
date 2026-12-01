@@ -91,8 +91,8 @@
     {
       "id": "prospero-mgr",
       "name": "Prospero Manager",
-      "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/ProsperoMgr.elf",
+      "filename": "ProsperoMgr_v1.2.1.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/ProsperoMgr_v1.2.1.elf",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
       "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
       "version": "v1.2.1",
