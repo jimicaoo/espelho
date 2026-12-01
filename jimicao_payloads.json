@@ -322,15 +322,6 @@
       "author": "ZiZc3"
     },
     {
-      "id": "PS5SX3-Installer",
-      "name": "PS5SX3 Installer",
-      "filename": "PS5SX3-Installer_v1.0.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer_v1.0.elf",
-      "description": "Instalador do emulador de PS3 PS5SX3.",
-      "version": "v1.0",
-      "category": "Patch de jogos"
-    },
-    {
       "id": "kstuff-ng",
       "name": "Kstuff NG",
       "filename": "kstuff_v1.00.elf",
