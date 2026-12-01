@@ -74,9 +74,6 @@
   "pldmgr_v0.6.5.elf": {
     "size": 2861528
   },
-  "kstuff_v1.00.elf": {
-    "size": 1997032
-  },
   "ps5vr-helper_v1.3.4.elf": {
     "size": 135512
   },
@@ -103,5 +100,8 @@
   },
   "shadowmountplus_v1.7beta12.elf": {
     "size": 3626576
+  },
+  "kstuff-ng_v1.00.elf": {
+    "size": 1997032
   }
 }
