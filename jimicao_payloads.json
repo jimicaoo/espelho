@@ -354,8 +354,8 @@
     {
       "id": "ps5-auto-mvfg",
       "name": "P55 MVFG Auto (Pro)",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120.elf",
+      "filename": "auto-mvfg120_v0.5.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120_v0.5.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-mvfg120.elf",
       "description": "Carregador automático com MVFG120 integrado: envie-o uma vez após fazer o jailbreak; a geração de frames é ativada sempre que um jogo é iniciado.",
