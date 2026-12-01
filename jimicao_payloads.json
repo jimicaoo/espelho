@@ -75,8 +75,7 @@
       "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
       "version": "v0.6.5",
       "last_update": "2026-11-30",
-      "category": "Ferramentas e utilitários",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+      "category": "Ferramentas e utilitários"
     },
     {
       "id": "kstuff-fpkg",
