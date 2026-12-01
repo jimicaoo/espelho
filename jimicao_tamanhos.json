@@ -77,9 +77,6 @@
   "pldmgr_v0.6.5.elf": {
     "size": 2861528
   },
-  "PS5SX3-Installer-fast_v1.0.elf": {
-    "size": 985248
-  },
   "kstuff_v1.00.elf": {
     "size": 1997032
   },
@@ -88,5 +85,8 @@
   },
   "astrobotvr2_v1.1.11.elf": {
     "size": 502992
+  },
+  "PS5SX3-Installer_v1.0.elf": {
+    "size": 985248
   }
 }
