@@ -390,7 +390,7 @@
     },
     {
       "id": "prefbar",
-      "name": "prefbar",
+      "name": "PrefBar",
       "filename": "prefbar_v0.3.1.elf",
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/prefbar_v0.3.1.elf",
       "source": "https://github.com/X1NONs/PrefBar/releases",
