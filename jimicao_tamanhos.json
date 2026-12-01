@@ -94,5 +94,8 @@
   },
   "LeonidaLoader_v0.3b1.elf": {
     "size": 8650528
+  },
+  "PS5SX3-Installer.elf": {
+    "size": 985248
   }
 }
