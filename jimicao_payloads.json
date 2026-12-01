@@ -340,6 +340,7 @@
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-baseps5_v0.5.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-baseps5.elf",
+      "description": "Carregador automático com MVFG120 integrado e baseps5 embutido: envie-o uma vez após fazer o jailbreak; a geração de frames é ativada sempre que um jogo é iniciado.",
       "version": "v0.5",
       "last_update": "2026-11-30",
       "category": "Patch de jogos",
