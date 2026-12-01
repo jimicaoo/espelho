@@ -375,6 +375,13 @@
       "filename": "PS5SX3-Installer.elf",
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer.elf",
       "checksum": "906fe2373a513702e573e7d1a1ecdeb875b6e7f62366580f413db0a2415cda2c"
+    },
+    {
+      "id": "PS5SX3-Installer-fast",
+      "name": "PS5SX3-Installer-fast",
+      "filename": "PS5SX3-Installer-fast.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer-fast.elf",
+      "checksum": "7a8824d0109de8a15ff9cbe1ea56a61412983f9beec435a2f098113a58643ce4"
     }
   ]
 }
