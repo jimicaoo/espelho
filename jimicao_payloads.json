@@ -368,6 +368,13 @@
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/LeonidaLoader_v0.3b1.elf",
       "version": "v0.3b1",
       "checksum": "f22af88fb5882584f5ec259a03a714b6c157e01d3f668cde7e0906b3561e9cb2"
+    },
+    {
+      "id": "PS5SX3-Installer",
+      "name": "PS5SX3-Installer",
+      "filename": "PS5SX3-Installer.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/PS5SX3-Installer.elf",
+      "checksum": "906fe2373a513702e573e7d1a1ecdeb875b6e7f62366580f413db0a2415cda2c"
     }
   ]
 }
