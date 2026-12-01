@@ -88,5 +88,23 @@
   },
   "PS5SX3-Installer_v1.0.elf": {
     "size": 985248
+  },
+  "auto-baseps5.elf": {
+    "size": 21837608
+  },
+  "auto-mvfg120.elf": {
+    "size": 21837608
+  },
+  "baseps5.elf": {
+    "size": 21725808
+  },
+  "fwprobe.elf": {
+    "size": 111912
+  },
+  "lsfg60.elf": {
+    "size": 21312728
+  },
+  "mvfg120.elf": {
+    "size": 21725808
   }
 }
