@@ -50,9 +50,6 @@
   "garlic-savemgr_v1.13.3.elf": {
     "size": 9741656
   },
-  "ps5vr-helper_v1.3.3.elf": {
-    "size": 135512
-  },
   "game-updater_v1.1.2.elf": {
     "size": 9002008
   },
@@ -91,5 +88,8 @@
   },
   "kstuff_v1.00.elf": {
     "size": 1997032
+  },
+  "ps5vr-helper.elf": {
+    "size": 135512
   }
 }
