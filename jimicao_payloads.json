@@ -67,18 +67,6 @@
       "category": "Rede"
     },
     {
-      "id": "pegasus-dl",
-      "name": "Pegasus dl",
-      "filename": "pegasus_dl_v1.11.0.elf",
-      "url": "https://jimicaoo.github.io/espelho/atualizados/pegasus_dl_v1.11.0.elf",
-      "source": "https://github.com/pegasus-ps5/pegasus-dl/releases/",
-      "source_direct": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/v1.11.0/pegasus_dl.elf",
-      "version": "v1.11.0",
-      "last_update": "2026-10-09",
-      "category": "Lojas",
-      "checksum": "32b69c2089bb545abfabd04d5827444698f9c4f1bc4915d72247cb781e8c23d9"
-    },
-    {
       "id": "payload-manager",
       "name": "Payload Manager",
       "filename": "pldmgr_v0.6.5.elf",
