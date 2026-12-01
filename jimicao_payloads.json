@@ -389,23 +389,17 @@
       "category": "Emuladores"
     },
     {
-      "id": "PrefBar",
-      "name": "PrefBar",
-      "filename": "Prefbar_V0.3.1.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/Prefbar_V0.3.1.elf",
+      "id": "prefbar",
+      "name": "prefbar",
+      "filename": "prefbar_v0.3.1.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/prefbar_v0.3.1.elf",
       "source": "https://github.com/X1NONs/PrefBar/releases",
       "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
       "version": "v0.3.1",
       "last_update": "2026-11-24",
       "category": "Ferramentas e utilitários",
       "author": "X1NONs"
-    },
-    {
-      "id": "prefbar_v0.3.1",
-      "name": "prefbar_v0.3.1",
-      "filename": "prefbar_v0.3.1.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/prefbar_v0.3.1.elf",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134"
     }
   ]
 }
