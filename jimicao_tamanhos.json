@@ -80,9 +80,6 @@
   "astrobotvr2_v1.1.11.elf": {
     "size": 502992
   },
-  "auto-mvfg120.elf": {
-    "size": 21837608
-  },
   "auto-baseps5_v0.5.elf": {
     "size": 21837608
   },
@@ -103,5 +100,8 @@
   },
   "kstuff-ng_v1.00.elf": {
     "size": 1997032
+  },
+  "auto-mvfg120_v0.5.elf": {
+    "size": 21837608
   }
 }
