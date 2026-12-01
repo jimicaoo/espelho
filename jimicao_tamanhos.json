@@ -88,5 +88,8 @@
   },
   "PS5SX3-Installer-fast_v1.0.elf": {
     "size": 985248
+  },
+  "kstuff.elf": {
+    "size": 1997032
   }
 }
