@@ -364,19 +364,6 @@
     {
       "id": "ps5-mvfg",
       "name": "ps5-mvfg",
-      "filename": "baseps5.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/baseps5.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/baseps5.elf",
-      "version": "v0.5",
-      "last_update": "2026-11-30",
-      "category": "Patch de jogos",
-      "checksum": "a00cdf7c3d7fc2daef445cf1d9daecc4713cf819239333d365c9e184aecb6ce2",
-      "author": "Swordpdf"
-    },
-    {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
       "filename": "fwprobe.elf",
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/fwprobe.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
