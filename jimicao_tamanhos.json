@@ -53,9 +53,6 @@
   "game-updater_v1.1.2.elf": {
     "size": 9002008
   },
-  "astrobotvr2_v1.1.1.elf": {
-    "size": 470304
-  },
   "byepervisor_reborn_1160_v1.0.elf": {
     "size": 206000
   },
@@ -91,5 +88,8 @@
   },
   "ps5vr-helper_v1.3.4.elf": {
     "size": 135512
+  },
+  "astrobotvr2.elf": {
+    "size": 502992
   }
 }
