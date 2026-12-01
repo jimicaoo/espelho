@@ -59,9 +59,6 @@
   "Host-PSM-ReLapse-v1.5.2-instala-host-pt.elf": {
     "size": 2131280
   },
-  "ProsperoMgr.elf": {
-    "size": 9717896
-  },
   "webkit-autoloader-installer_v0.8.4.elf": {
     "size": 1885440
   },
@@ -103,5 +100,8 @@
   },
   "auto-mvfg120_v0.5.elf": {
     "size": 21837608
+  },
+  "ProsperoMgr_v1.2.1.elf": {
+    "size": 9717896
   }
 }
