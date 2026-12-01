@@ -335,7 +335,7 @@
     },
     {
       "id": "ps5-mvfg-auto-baseps5",
-      "name": "P55 MVFG Auto Base",
+      "name": "P55 MVFG Auto (Base)",
       "filename": "auto-baseps5_v0.5.elf",
       "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-baseps5_v0.5.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
