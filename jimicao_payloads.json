@@ -360,6 +360,13 @@
       "category": "Patch de jogos",
       "checksum": "7486265164e142205c7d9a6cb04433d90f8846b5173be927fda5c12edfc5b962",
       "author": "Swordpdf"
+    },
+    {
+      "id": "LeonidaLoader_v0.3b1",
+      "name": "LeonidaLoader_v0.3b1",
+      "filename": "LeonidaLoader_v0.3b1.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/LeonidaLoader_v0.3b1.elf",
+      "checksum": "f22af88fb5882584f5ec259a03a714b6c157e01d3f668cde7e0906b3561e9cb2"
     }
   ]
 }
