@@ -65,9 +65,6 @@
   "webkit-autoloader-installer_v0.8.4.elf": {
     "size": 1885440
   },
-  "shadowmountplus.elf": {
-    "size": 3626576
-  },
   "kstuff-1.15-dr-test5.elf": {
     "size": 1927240
   },
@@ -103,5 +100,8 @@
   },
   "Prefbar_V0.3.1.elf": {
     "size": 1099552
+  },
+  "shadowmountplus_v1.7beta12.elf": {
+    "size": 3626576
   }
 }
