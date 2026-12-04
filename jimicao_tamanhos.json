@@ -101,10 +101,10 @@
   "prefbar_v0.3.1.elf": {
     "size": 1099552
   },
-  "OnionHEN.elf": {
-    "size": 4369416
-  },
   "kstuff-ng_v1.03.elf": {
     "size": 2020776
+  },
+  "OnionHEN_v1.0.0-beta2.elf": {
+    "size": 4369416
   }
 }
