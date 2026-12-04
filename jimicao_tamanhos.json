@@ -95,9 +95,6 @@
   "shadowmountplus_v1.7beta12.elf": {
     "size": 3626576
   },
-  "kstuff-ng_v1.00.elf": {
-    "size": 1997032
-  },
   "auto-mvfg120_v0.5.elf": {
     "size": 21837608
   },
@@ -106,5 +103,8 @@
   },
   "prefbar_v0.3.1.elf": {
     "size": 1099552
+  },
+  "kstuff.elf": {
+    "size": 2020776
   }
 }
