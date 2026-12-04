@@ -326,8 +326,8 @@
     {
       "id": "kstuff-ng",
       "name": "Kstuff NG",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/kstuff.elf",
+      "filename": "kstuff-ng_v1.03.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/kstuff-ng_v1.03.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
       "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
       "version": "v1.03",
