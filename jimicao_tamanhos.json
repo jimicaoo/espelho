@@ -5,9 +5,6 @@
   "LegacyJB_v1.2.1.elf": {
     "size": 493464
   },
-  "OnionHEN_v0.9.0.elf": {
-    "size": 4676224
-  },
   "apr_emu_updater_v2.0.6.elf": {
     "size": 493456
   },
@@ -106,5 +103,8 @@
   },
   "kstuff.elf": {
     "size": 2020776
+  },
+  "OnionHEN.elf": {
+    "size": 4369416
   }
 }
