@@ -389,12 +389,13 @@
       "author": "Swordpdf"
     },
     {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "fwprobe.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/fwprobe.elf",
+      "id": "ps5-mvfg-probe",
+      "name": "PS5 mvfg Probe",
+      "filename": "fwprobe_v0.9.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/fwprobe_v0.9.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+      "description": "Apenas para diagnósticos: firmware, verificação do jogo, e o que já utiliza o preenchimento de código do jogo.",
       "version": "v0.9",
       "last_update": "2026-12-04",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
