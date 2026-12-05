@@ -376,13 +376,15 @@
     },
     {
       "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120.elf",
+      "name": "PS5 mvfg (auto)",
+      "filename": "auto-mvfg120_v0.9.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120_v0.9.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "description": "Recomendado. Iniciador automático: envie-o uma vez após o jailbreak e a geração de quadros é ativada sempre que um jogo é iniciado.",
       "version": "v0.9",
       "last_update": "2026-12-04",
+      "category": "Patch de jogos",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf"
     },
