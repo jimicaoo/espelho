@@ -373,6 +373,42 @@
       "category": "Ferramentas e utilitários",
       "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
       "author": "X1NONs"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
+      "author": "Swordpdf"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "fwprobe.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/fwprobe.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
+      "author": "Swordpdf"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/mvfg120.elf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "author": "Swordpdf"
     }
   ]
 }
