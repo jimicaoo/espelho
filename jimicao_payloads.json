@@ -326,14 +326,14 @@
     {
       "id": "kstuff-ng",
       "name": "Kstuff NG",
-      "filename": "kstuff-ng_v1.03.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/kstuff-ng_v1.03.elf",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-      "version": "v1.03",
-      "last_update": "2026-12-03",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "version": "v1.04",
+      "last_update": "2026-12-04",
       "category": "Sistema",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch"
     },
     {
