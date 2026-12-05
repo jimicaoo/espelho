@@ -352,20 +352,6 @@
       "author": "Swordpdf"
     },
     {
-      "id": "ps5-auto-mvfg",
-      "name": "P55 MVFG Auto (Pro)",
-      "filename": "auto-mvfg120_v0.5.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/auto-mvfg120_v0.5.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-mvfg120.elf",
-      "description": "Carregador automático com MVFG120 integrado: envie-o uma vez após fazer o jailbreak; a geração de frames é ativada sempre que um jogo é iniciado.",
-      "version": "v0.5",
-      "last_update": "2026-11-30",
-      "category": "Patch de jogos",
-      "checksum": "7486265164e142205c7d9a6cb04433d90f8846b5173be927fda5c12edfc5b962",
-      "author": "Swordpdf"
-    },
-    {
       "id": "leonida-loader",
       "name": "Leonida Loader",
       "filename": "LeonidaLoader_v0.3b1.elf",
