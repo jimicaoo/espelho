@@ -101,13 +101,13 @@
   "pldmgr_v0.6.6.elf": {
     "size": 2845144
   },
-  "auto-mvfg120.elf": {
-    "size": 23009112
-  },
   "fwprobe.elf": {
     "size": 111944
   },
   "mvfg120.elf": {
     "size": 22880376
+  },
+  "auto-mvfg120_v0.9.elf": {
+    "size": 23009112
   }
 }
