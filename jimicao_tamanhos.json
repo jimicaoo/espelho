@@ -65,9 +65,6 @@
   "vi-patch_v1.5.elf": {
     "size": 152792
   },
-  "pldmgr_v0.6.5.elf": {
-    "size": 2861528
-  },
   "ps5vr-helper_v1.3.4.elf": {
     "size": 135512
   },
@@ -106,5 +103,8 @@
   },
   "kstuff_v1.04.elf": {
     "size": 1987896
+  },
+  "pldmgr_v0.6.6.elf": {
+    "size": 2845144
   }
 }
