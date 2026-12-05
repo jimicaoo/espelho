@@ -402,13 +402,15 @@
     },
     {
       "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "mvfg120.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/mvfg120.elf",
+      "name": "PS5 mvfg",
+      "filename": "mvfg120_v0.9.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/mvfg120_v0.9.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "description": "Somente uma execução. A merma geração de frames, menu e opções da versão \"auto\".",
       "version": "v0.9",
       "last_update": "2026-12-04",
+      "category": "Patch de jogos",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf"
     }
