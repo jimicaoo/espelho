@@ -56,9 +56,6 @@
   "Host-PSM-ReLapse-v1.5.2-instala-host-pt.elf": {
     "size": 2131280
   },
-  "webkit-autoloader-installer_v0.8.4.elf": {
-    "size": 1885440
-  },
   "kstuff-1.15-dr-test5.elf": {
     "size": 1927240
   },
@@ -109,5 +106,8 @@
   },
   "OnionHEN_v1.0.0-beta3.elf": {
     "size": 4366920
+  },
+  "webkit-autoloader-installer_v0.9.0.elf": {
+    "size": 1819904
   }
 }
