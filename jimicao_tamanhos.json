@@ -98,9 +98,6 @@
   "fwprobe_v0.9.elf": {
     "size": 111944
   },
-  "OnionHEN_v1.0.0-beta3.elf": {
-    "size": 4366920
-  },
   "webkit-autoloader-installer_v0.9.0.elf": {
     "size": 1819904
   },
@@ -112,5 +109,8 @@
   },
   "Host-PSM-ReLapse-v1.6.0-instala-host-pt.elf": {
     "size": 2147664
+  },
+  "OnionHEN.elf": {
+    "size": 1687880
   }
 }
