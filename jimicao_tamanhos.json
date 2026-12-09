@@ -101,9 +101,6 @@
   "webkit-autoloader-installer_v0.9.0.elf": {
     "size": 1819904
   },
-  "PS5_LiteJB_v1.0.1.elf": {
-    "size": 1918208
-  },
   "Host-PSM-ReLapse-v1.6.0-instala-host-en.elf": {
     "size": 2147664
   },
@@ -112,5 +109,8 @@
   },
   "OnionHEN_v1.0.0-beta4.elf": {
     "size": 1687880
+  },
+  "PS5_LiteJB_v1.0.2.elf": {
+    "size": 1836288
   }
 }
