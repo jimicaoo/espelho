@@ -107,10 +107,10 @@
   "Host-PSM-ReLapse-v1.6.0-instala-host-pt.elf": {
     "size": 2147664
   },
-  "OnionHEN_v1.0.0-beta4.elf": {
-    "size": 1687880
-  },
   "PS5_LiteJB_v1.0.2.elf": {
     "size": 1836288
+  },
+  "OnionHEN.elf": {
+    "size": 1724456
   }
 }
