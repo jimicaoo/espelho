@@ -68,9 +68,6 @@
   "Prefbar_V0.3.1.elf": {
     "size": 1099552
   },
-  "shadowmountplus_v1.7beta12.elf": {
-    "size": 3626576
-  },
   "ProsperoMgr_v1.2.1.elf": {
     "size": 9717896
   },
@@ -112,5 +109,8 @@
   },
   "nanodns_v0.4a.elf": {
     "size": 132360
+  },
+  "shadowmountplus.elf": {
+    "size": 3643120
   }
 }
