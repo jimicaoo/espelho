@@ -145,14 +145,14 @@
     {
       "id": "legacy-jb",
       "name": "Legacy JB",
-      "filename": "LegacyJB_v1.2.1.elf",
-      "url": "https://jimicaoo.github.io/espelho/atualizados/LegacyJB_v1.2.1.elf",
+      "filename": "LegacyJB_1.2.3.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/LegacyJB_1.2.3.elf",
       "source": "https://github.com/Phoenixx1202/LegacyJB/releases",
-      "source_direct": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf",
-      "version": "1.2.1",
-      "last_update": "2026-09-29",
+      "source_direct": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.3/LegacyJB_1.2.3.elf",
+      "version": "1.2.3",
+      "last_update": "2026-12-25",
       "category": "Sistema",
-      "checksum": "7633372f39a7a6e460f3990b02cd07026f4e5591aefd2509f8c6338f03b8440b",
+      "checksum": "a96c4a7f2751784e72b0972c2080be432f02ed4a0844511154d46018c6d56567",
       "author": "Phoenixx1202"
     },
     {
