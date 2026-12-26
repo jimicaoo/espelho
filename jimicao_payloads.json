@@ -59,8 +59,8 @@
     {
       "id": "nano-dns",
       "name": "Nano DNS",
-      "filename": "nanodns.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/nanodns.elf",
+      "filename": "nanodns_v0.4a.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/nanodns_v0.4a.elf",
       "source": "https://github.com/drakmor/nanoDNS/releases/",
       "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
       "description": "Servidor DNS personalizado para bloquear atualizações e redirecionar conexões",
