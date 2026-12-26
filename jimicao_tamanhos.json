@@ -2,9 +2,6 @@
   "Host-PSM-Offline-Installer-v1.1.0.elf": {
     "size": 2180432
   },
-  "LegacyJB_v1.2.1.elf": {
-    "size": 493464
-  },
   "apr_emu_updater_v2.0.6.elf": {
     "size": 493456
   },
@@ -112,5 +109,8 @@
   },
   "OnionHEN_v1.0.0-beta8.elf": {
     "size": 1741208
+  },
+  "LegacyJB_1.2.3.elf": {
+    "size": 493504
   }
 }
