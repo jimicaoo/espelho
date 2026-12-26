@@ -27,14 +27,14 @@
     {
       "id": "onionhen",
       "name": "OnionHEN",
-      "filename": "OnionHEN_v1.0.0-beta8.elf",
-      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/OnionHEN_v1.0.0-beta8.elf",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/jimicaoo/espelho/raw/main/atualizados/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases/",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-      "version": "v1.0.0-beta8",
-      "last_update": "2026-12-14",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
+      "version": "v1.0.0-beta10",
+      "last_update": "2026-12-21",
       "category": "Hen like",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b"
     },
     {
       "id": "apr-emu-updater",
