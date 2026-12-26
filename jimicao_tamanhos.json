@@ -71,9 +71,6 @@
   "ProsperoMgr_v1.2.1.elf": {
     "size": 9717896
   },
-  "prefbar_v0.3.1.elf": {
-    "size": 1099552
-  },
   "pldmgr_v0.6.6.elf": {
     "size": 2845144
   },
@@ -112,5 +109,8 @@
   },
   "shadowmountplus_v1.17beta13b.elf": {
     "size": 3643120
+  },
+  "Prefbar_V0.4.1.elf": {
+    "size": 1201200
   }
 }
