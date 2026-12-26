@@ -80,9 +80,6 @@
   "prefbar_v0.3.1.elf": {
     "size": 1099552
   },
-  "kstuff_v1.04.elf": {
-    "size": 1987896
-  },
   "pldmgr_v0.6.6.elf": {
     "size": 2845144
   },
@@ -112,5 +109,8 @@
   },
   "LegacyJB_1.2.3.elf": {
     "size": 493504
+  },
+  "kstuff.elf": {
+    "size": 2004280
   }
 }
