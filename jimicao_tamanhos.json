@@ -11,9 +11,6 @@
   "game-compressor_v1.0.4.elf": {
     "size": 1289424
   },
-  "nanoDNS_v0.4.elf": {
-    "size": 132352
-  },
   "ps5-self-pager-full-system_v1.2.elf": {
     "size": 110848
   },
@@ -112,5 +109,8 @@
   },
   "kstuff-ng_v1.05.elf": {
     "size": 2004280
+  },
+  "nanodns.elf": {
+    "size": 132360
   }
 }
